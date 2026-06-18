@@ -1,0 +1,436 @@
+:root {
+  /* RainbowKit Colors */
+            <h5 class="fw-bold text-center mb-5"\r
+  --color-aurora-gradient: #3898ff;
+  --gradient-aurora-gradient: linear-gradient(to right, rgb(56, 152, 255), rgb(122, 112, 255));
+  --color-electric-violet: #7a70ff;
+  --color-deep-iris: #38228f;
+  --color-void: #000000;
+  --color-obsidian: #1b1c1e;
+  --color-shadow: #121314;
+  --color-graphite: #25292e;
+  --color-slate: #2f3334;
+  --color-carbon: #353a3b;
+  --color-pewter: #646566;
+  --color-fog: #95979c;
+  --color-snow: #ffffff;
+  --color-mist: #f0f1f5;
+
+  /* Typography */
+  --font-sfrounded: 'SFRounded', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sfmono: 'SFMono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Overriding old variables to map to new tokens */
+  --bg: var(--color-void);
+  --fg: var(--color-snow);
+  --slate-300: var(--color-mist);
+  --slate-400: var(--color-fog);
+  --slate-500: var(--color-pewter);
+  --slate-800: var(--color-obsidian);
+  --slate-900: var(--color-obsidian);
+  --brand-primary: var(--color-signal-blue);
+  --brand-accent: var(--color-electric-violet);
+  --brand-gold: #ff801f;
+}
+
+body {
+  background-color: var(--color-void) !important;
+  background-image: none !important;
+  color: var(--color-snow) !important;
+  font-family: var(--font-sfrounded) !important;
+}
+
+h1, h2, h3, h4, h5, h6, .brand-name, .btn, .nav-link
+  transform: translateY(-8px);\r
+  border-color: rgba(0, 198, 255, 0.35);\r
+  box-shadow: 0 20px 50px rgba(0, 150, 255, 0.14);\r
+  background: #0d1526;\r
+}\r
+.sc-badge {\r
+  display: inline-flex;\r
+  align-items: center;\r
+  position: static;\r
+  font-size: 10px;\r
+  font-weight: 700;\r
+  padding: 4px 10px;\r
+  border-radius: 999px;\r
+  letter-spacing: 0.05em;\r
+  text-transform: uppercase;\r
+  margin-bottom: 0.6rem;\r
+  width: fit-content;\r
+}\r
+.sc-badge.popula
+  color: var(--color-snow) !important;
+}
+
+/* Background resets */
+#process, #testimonials, #pricing, #case-study, .section, #dashboard-section, .seo-content {
+  background: var(--color-void) !important;
+}
+
+/* Timeline & Icons */
+.timeline-node {
+  background: var(--color-obsidian) !important;
+  border: 1px solid var(--color-graphite) !important;
+}
+
+.industry-icon, .benefit-icon-wrap, .trust-icon-wrap, .service-icon-wrap, .val-icon-wrap, .contact-icon-wrap {
+  border-radius: 12px !important;
+  background: var(--color-obsidian) !important;
+  border: 1px solid var(--color-graphite) !important;
+  box-shadow: rgba(255, 255, 255, 0.12) 0px 0px 0px 1px inset !important;
+}
+
+/* ISO Badges on Home page */
+.iso-badge {
+  background: var(--color-obsidian) !important;
+  border: 1px solid var(--color-graphite) !important;
+  border-radius: 24px !important;
+  box-shadow: rgba(0, 0, 0, 0.4) 0px 8px 24px 0px !important;
+}
+
+/* Navbar */
+#mainNavbar.scrolled {
+  background: var(--color-obsidian) !important;
+  border-bottom: 1px solid var(--color-graphite) !important;
+}
+@media (max-width: 991.98px) {
+  .custom-mobile-menu {
+    background-color: var(--color-obsidian) !important;
+    border-left: 1px solid var(--color-graphite) !important;
+  }
+}
+
+/* Footer */
+footer {
+  background: var(--color-void) !important;
+  border-top: 1px solid var(--color-graphite) !important;
+}
+
+/* Remove ::before elements causing glows */
+.testimonial-card::before, .dashboard-section::before, .pricing-card::before, .why-stat-card::before {
+  display: none !important;
+}
+
+/* Make body background absolutely black */
+html {
+  background-color: var(--color-void) !important;
+}
+
+        <i data-lucide="menu" style="width:28px;height:28px;color:white;"></i>\r
+      </button>\r
+      <div class="offcanvas-lg offcanvas-end custom-mobile-menu" tabindex="-1" id="navMenu"\r
+        aria-labelledby="navMenuLabel">\r
+        <div class="offcanvas-header border-bottom border-secondary border-opacity-25 py-3 px-4 d-lg-none">\r
+          <a class="navbar-brand m-0" href="index.html">\r
+            <img src="images/logo.webp" alt="Runethics" style="height:32px;width:auto;" loading="lazy">\r
+          </a>\r
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#navMenu"\r
+            aria-label="Close"></button>\r
+        </div>\r
+        <div class="offcanvas-body px-4 px-lg-0 pt-4 pt-lg-0 flex-grow-1">\r
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">\r
+            <li class="nav-item"><a class="nav-link mobile-nav-link active" href="index.html"><i data-lucide="home"\r
+                  class="nav-icon"></i> Home</a></li>\r
+            <li class="nav-item"><a class="nav-link mobile-nav-link" href="services.html"><i data-lucide="briefcase"\r
+                  class="nav-icon"></i> Services</a></li>\r
+            <li class="nav-item"><a class="nav-link mobile-nav-link" href="about.html"><i data-lucide="users"\r
+                  class="nav-icon"></i> About</a></li>\r
+            <li class="nav-item"><a class="nav-link mobile-nav-link" href="contact.html"><i data-lucide="phone"\r
+       
+              class="text-slate-500" style="letter-spacing:0.05em;text-transform:uppercase;font-size:0.85rem;">The ISO\r
+              Certification Journey</h5>\r
+            <div class="iso-flow-container">\r
+              <div class="iso-flow-step">\r
+                <div class="iso-flow-icon" style="background:linear-gradient(135deg,#3b82f6,#1d4ed8);">\r
+                  <i data-lucide="file-text" style="width:22px;height:22px;color:white;"></i>\r
+                </div>\r
+                <div class="iso-flow-label">ISO Standard</div>\r
+                <div class="iso-flow-desc">Global framework published by ISO</div>\r
+              </div>\r
+              <div class="iso-flow-arrow">→</div>\r
+              <div class="iso-flow-step">\r
+                <div class="iso-flow-icon" style="background:linear-gradient(135deg,#8b5cf6,#6d28d9);">\r
+                  <i data-lucide="settings" style="width:22px;height:22px;color:white;"></i>\r
+                </div>\r
+                <div class="iso-flow-label">Implementation</div>\r
+                <div class="iso-flow-desc">Adopt processes &amp; documentation</div>\r
+              </div>\r
+              <div class="iso-flow-arrow">→</div>\r
+              <div class="iso-flow-step">\r
+                <div class="iso-flow-icon" style="background:linear-gradient(135deg,#f59e0b,#d97706);">\r
+                  <i data-lucide="search" style="width:22px;height:22px;color:white;"></i>\r
+                </div>\r
+                <div class="iso-flow-label">Audit</div>\r
+                <div class="iso-flow-desc">Independent body verifies compliance</div>\r
+              </div>\r
+              <div class="iso-flow-arrow">→</div>\r
+    width: 60px !important;
+  padding: 3px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+.case-meta-row:last-child {
+  border-bottom: none;
+}
+.case-meta-label {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+.case-meta-val {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #f0f1f5;
+}
+
+/* ── FAQ Accordion ───────────────────────────────────────────────── */
+.faq-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.faq-item {
+  background: var(--color-obsidian, #1b1c1e);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+.faq-item:has(.show) {
+  border-color: rgba(59, 130, 246, 0.35);
+}
+.faq-question {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 1.1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #f0f1f5;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.faq-question:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+.faq-chevron {
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+  color: #64748b;
+}
+.faq-question[aria-expanded="true"] .faq-chevron,
+.faq-question:not(.collapsed) .faq-chevron {
+  transform: rotate(180deg);
+  color: #60a5fa;
+}
+.faq-answer {
+  padding: 0 1.25rem 1.1rem;
+  font-size: 0.9rem;
+  color: #94a3b8;
+  line-height: 1.75;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  margin-top: -1px;
+  padding-top: 0.85rem;
+}
+
+    opacity: 0;\r
+    transform: scale(0.8) translateY(16px);\r
+  }\r
+  to {\r
+    opacity: 1;\r
+    transform: scale(1) translateY(0);\r
+  }\r
+}\r
+#sticky-cta {\r
+  display: none;\r
+  position: fixed;\r
+  bottom: 0;\r
+  left: 0;\r
+  right: 0;\r
+  z-index: 1000;\r
+  background: rgba(2, 6, 23, 0.95);\r
+  backdrop-filter: blur(12px);\r
+  border-top: 1px solid rgba(59, 130, 246, 0.2);\r
+  padding: 0.85rem 1rem;\r
+}\r
+@media (max-width: 767px) {\r
+  #sticky-cta {\r
+    display: block;\r
+  }\r
+  body {\r
+    padding-bottom: 72px;\r
+  }\r
+}\r
+#sticky-cta .btn-brand {\r
+  width: 100%;\r
+  font-size: 0.9rem;\r
+  padding: 0.75rem;\r
+}\r
+#sticky-cta .urgency-text {\r
+  text-align: center;\r
+  font-size: 0.67rem;\r
+  color: var(--brand-gold);\r
+  margin-bottom: 0.4rem;\r
+  font-weight: 600;\r
+  text-transform: uppercase;\r
+  letter-spacing: 0.05em;\r
+  animation: pulse 2s infinite;\r
+}\r
+.why-stat-card {\r
+  background: rgba(255, 255, 255, 0.04);\r
+  border: 1px solid rgba(255, 255, 255, 0.08);\r
+  border-radius: 1.25rem;\r
+  padding: 1.75rem 1.5rem;\r
+  text-align: center;\r
+  transition: all 0.35s ease;\r
+  position: relative;\r
+  overflow: hidden;\r
+}\r
+.why-stat-card::before {\r
+  content: '';\r
+  position: absolute;\r
+  inset: 0;\r
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.07), transparent);\r
+  opacity: 0;\r
+  transition: opacity 0.3s;\r
+}\r
+.why-stat-card:hover {\r
+  transform: translateY(-10px);\r
+  border-color: rgba(59, 130, 246, 0.35);\r
+  box-shadow: 0 20px 50px rgba(59, 130, 246, 0.15);\r
+}\r
+.why-stat-card:hover::before {\r
+  margin-bottom: 1rem;
+  color: var(--slate-300);
+}
+.check-circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(20, 184, 166, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-accent);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.industry-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  width: 120px;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  transition: background 0.3s;
+  cursor: default;
+}
+.industry-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+.industry-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--slate-800);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--slate-400);
+  transition: background 0.3s, color 0.3s;
+}
+.industry-item:hover .industry-icon {
+  background: var(--brand-primary);
+  color: white;
+}
+#final-cta {
+  padding: 6rem 0;
+}
+.cta-box {
+  position: relative;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+.cta-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #1e3a8a, #0f172a);
+}
+footer {
+  background: linear-gradient(180deg, #020617 0%, #071226 100%);
+  padding: 70px 20px 30px;
+    height: 60px !important;
+  }
+  .contact_icon {
+    width: 44px !important;
+    height: 44px !important;
+    font-size: 24px !important;
+  }
+  .glass-card {
+    padding: 1rem !important;
+  }
+  .glass-card h3 {
+    font-size: 1.15rem !important;
+  }
+  .glass-card h5 {
+    font-size: 0.95rem !important;
+    margin-bottom: 0.35rem !important;
+  }
+  .glass-card p {
+    font-size: 0.8rem !important;
+    line-height: 1.4 !important;
+  }
+  .glass-card li span {
+    font-size: 0.8rem !important;
+  }
+  .glass-card li i {
+    width: 14px !important;
+    height: 14px !important;
+    margin-right: 6px !important;
+  }
+  .benefit-icon-wrap {
+    width: 36px !important;
+    height: 36px !important;
+    margin-bottom: 0.75rem !important;
+  }
+  .benefit-icon-wrap i {
+    width: 18px !important;
+    height: 18px !important;
+  }
+  #trust-strip {
+    padding: 1rem 0 !important;
+  }
+  #trust-strip .row {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    scrollbar-width: none;
+  }
+  #trust-strip .row::-webkit-scrollbar {
+    display: none;
+  }
+  #trust-strip .col {
+    flex: 0 0 auto;
+    width: 120px;
+  }
+  .trust-item {
+    gap: 0.35rem;
+  }
+  .trust-icon-wrap {
+    width: 40px !important;
+    height: 40px !important;
+  }
+  .trust-icon-wrap span {
+    font-size: 18px !important;
+  }
+  .trust-item span.text-slate-300 {
+    font-size: 0.75rem !important;
+  }
+  #industries-list {

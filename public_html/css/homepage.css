@@ -1,0 +1,738 @@
+/* ═══════════════════════════════════════════════════════════════════
+   homepage.css — ISO-Centric Homepage Sections
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* ── Hero Override for 1-Screen Fit ───────────────────────────────── */
+#hero {
+  padding-top: 8rem !important;
+  padding-bottom: 2rem !important;
+  min-height: calc(100vh - 80px) !important;
+}
+
+/* ── Hero: CSS Certificate Mockup (right column) ─────────────────── */
+.hero-certificate-wrapper {
+  perspective: 1000px;
+  max-width: 420px;
+  margin-left: auto;
+}
+.hero-certificate {
+  background: linear-gradient(145deg, #ffffff, #f1f5f9);
+  padding: 10px;
+  border-radius: 6px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.1);
+  transform: rotateY(-6deg) rotateX(4deg);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.hero-certificate:hover {
+  transform: rotateY(0deg) rotateX(0deg) translateY(-5px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.2);
+}
+.cert-border {
+  border: 2px solid #cbd5e1;
+  padding: 2.5rem 2rem;
+  border-radius: 3px;
+  text-align: center;
+  position: relative;
+  background: #ffffff;
+  background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(0,0,0,0.01) 10px, rgba(0,0,0,0.01) 20px);
+}
+.cert-header {
+  font-family: serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1e293b;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+}
+.cert-body {
+  font-size: 0.65rem;
+  color: #64748b;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.cert-company {
+  font-family: serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 0.5rem;
+  display: inline-block;
+  min-width: 70%;
+}
+.cert-iso {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #2563eb;
+  letter-spacing: 1px;
+}
+.cert-seal {
+  position: absolute;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 48px;
+  height: 48px;
+  color: #fbbf24;
+  fill: rgba(251, 191, 36, 0.2);
+  filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+}
+
+
+
+/* Eyebrow label — replaces the animated badge */
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.eyebrow-line {
+  display: inline-block;
+  width: 28px;
+  height: 2px;
+  background: #3b82f6;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+.eyebrow-text {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #60a5fa;
+}
+
+/* Trust pills — minimal, text-focused */
+.hero-trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.trust-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #ffffff;
+  border: 1px solid rgba(74, 222, 128, 0.18);
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  color: #cbd5e1;
+  font-weight: 500;
+}
+
+/* Ghost CTA button */
+.btn-hero-ghost {
+  background: #ffffff; !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  border-top-color: rgba(255, 255, 255, 0.25) !important;
+  color: #f1f5f9 !important;
+  font-weight: 500 !important;
+  border-radius: 50px !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+.btn-hero-ghost:hover {
+  border-color: rgba(255, 255, 255, 0.4) !important;
+  color: var(--slate-900); !important;
+  background: #ffffff; !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Social proof bar — the 4 stat blocks */
+.hero-proof-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+}
+.proof-stat {
+  flex: 1;
+  min-width: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 0.75rem;
+  gap: 2px;
+  text-align: center;
+}
+.proof-stat-num {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--slate-900);
+  line-height: 1.1;
+  font-family: 'Poppins', sans-serif;
+}
+.proof-stat-label {
+  font-size: 0.68rem;
+  color: #64748b;
+  line-height: 1.4;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.proof-stars {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 2px;
+}
+.proof-divider {
+  width: 1px;
+  height: 40px;
+  background: #ffffff;
+  flex-shrink: 0;
+}
+
+/* ── ISO Credentials Panel (hero right) ─────────────────────────── */
+.hero-credentials-panel {
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  overflow: hidden;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255,255,255,0.04) inset;
+}
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  background: #ffffff;
+}
+.panel-header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.panel-header-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 3px 9px;
+  border-radius: 4px;
+  background: #ffffff;
+  border: 1px solid rgba(34, 197, 94, 0.2);
+  color: #4ade80;
+}
+.panel-body {
+  display: flex;
+  flex-direction: column;
+}
+.cred-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  text-decoration: none;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+.cred-row:last-child {
+  border-bottom: none;
+}
+.cred-row:hover {
+  background: #ffffff;
+}
+.cred-row:hover .cred-title {
+  color: var(--slate-900);
+}
+.cred-left {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+.cred-icon-box {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.cred-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--slate-900);
+  line-height: 1.2;
+  letter-spacing: 0.2px;
+  transition: color 0.2s;
+}
+.cred-sub {
+  font-size: 0.75rem;
+  color: #64748b;
+  margin-top: 2px;
+}
+.cred-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.cred-tag {
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #ffffff;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  color: #60a5fa;
+  white-space: nowrap;
+}
+.cred-row-more {
+  background: #ffffff;
+}
+.cred-row-more:hover {
+  background: #ffffff;
+}
+.panel-footer {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 0.75rem 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  background: #ffffff;
+  font-size: 0.75rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+/* ── Education Banner ────────────────────────────────────────────── */
+.iso-education-banner {
+  background: #ffffff;
+  border-top: 1px solid rgba(14, 118, 253, 0.18);
+  border-bottom: 1px solid rgba(14, 118, 253, 0.18);
+  padding: 1.75rem 0;
+}
+.edu-arrow {
+  color: #60a5fa;
+  margin-right: 6px;
+  font-weight: 600;
+}
+
+/* ── ISO Flow Infographic ────────────────────────────────────────── */
+.iso-flow-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.iso-flow-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 100px;
+  max-width: 130px;
+  padding: 0.5rem;
+}
+.iso-flow-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.6rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+.iso-flow-label {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--slate-900);
+  margin-bottom: 0.25rem;
+}
+.iso-flow-desc {
+  font-size: 0.72rem;
+  color: #94a3b8;
+  line-height: 1.4;
+}
+.iso-flow-arrow {
+  font-size: 1.4rem;
+  color: #3b82f6;
+  padding: 0 0.25rem;
+  flex-shrink: 0;
+  font-weight: 700;
+}
+@media (max-width: 767px) {
+  .iso-flow-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .iso-flow-step {
+    flex-direction: row;
+    max-width: 100%;
+    text-align: left;
+    gap: 1rem;
+  }
+  .iso-flow-icon {
+    flex-shrink: 0;
+    margin-bottom: 0;
+  }
+  .iso-flow-arrow {
+    transform: rotate(90deg);
+    align-self: center;
+  }
+}
+
+/* ── ISO Comparison Table ────────────────────────────────────────── */
+.iso-comparison-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  font-size: 0.9rem;
+}
+.iso-comparison-table thead tr {
+  background: #ffffff;
+}
+.iso-comparison-table th {
+  padding: 1rem 1.25rem;
+  text-align: left;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #94a3b8;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+.iso-comparison-table td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  vertical-align: middle;
+}
+.iso-comparison-table tbody tr:last-child td {
+  border-bottom: none;
+}
+.iso-comparison-table tbody tr {
+  transition: all 0.2s;
+  border-left: 3px solid transparent;
+}
+.iso-comparison-table tbody tr:hover {
+  background: #ffffff;
+}
+.iso-comparison-table .featured-row {
+  background: #ffffff;
+  border-left: 3px solid #3b82f6;
+}
+.iso-table-badge {
+  font-size: 0.95rem;
+  font-weight: 700;
+  white-space: nowrap;
+  letter-spacing: 0.03em;
+}
+.table-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #60a5fa;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+.table-link:hover {
+  color: #93c5fd;
+  transform: translateX(4px);
+}
+.industry-pill {
+  display: inline-block;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+  font-size: 0.72rem;
+  padding: 3px 8px;
+  color: #94a3b8;
+  margin-right: 4px;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ── Statistics Strip ────────────────────────────────────────────── */
+.stats-strip {
+  background: #ffffff;
+  border-top: 1px solid rgba(14, 118, 253, 0.12);
+  border-bottom: 1px solid rgba(14, 118, 253, 0.12);
+  padding: 2.5rem 0;
+}
+.stat-num {
+  font-size: 2rem;
+  font-weight: 800;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.1;
+}
+.stat-label {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+/* ── Certification Roadmap ───────────────────────────────────────── */
+.cert-roadmap {
+  display: flex;
+  flex-direction: column;
+}
+.roadmap-step {
+  display: flex;
+  align-items: stretch;
+  gap: 1.25rem;
+}
+.roadmap-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+.roadmap-num {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--slate-900);
+  flex-shrink: 0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+  z-index: 1;
+}
+.roadmap-line {
+  width: 2px;
+  flex: 1;
+  background: linear-gradient(to bottom, rgba(59, 130, 246, 0.3), rgba(59, 130, 246, 0.05));
+  margin: 6px 0;
+  min-height: 24px;
+}
+.roadmap-content {
+  flex: 1;
+}
+
+/* ── Documentation Items ─────────────────────────────────────────── */
+.doc-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 10px;
+  padding: 0.6rem 0.85rem;
+  font-size: 0.875rem;
+  color: #cbd5e1;
+  transition: background 0.2s;
+}
+.doc-item:hover {
+  background: #ffffff;
+}
+
+/* ── Receive Cards ───────────────────────────────────────────────── */
+.receive-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.receive-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4) !important;
+}
+.receive-icon {
+  font-size: 2.4rem;
+  margin-bottom: 0.75rem;
+  line-height: 1;
+}
+
+/* ── Case Study Meta ─────────────────────────────────────────────── */
+.case-study-meta {
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+.case-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+.case-meta-row:last-child {
+  border-bottom: none;
+}
+.case-meta-label {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+.case-meta-val {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--slate-900);
+}
+
+/* ── FAQ Accordion ───────────────────────────────────────────────── */
+.faq-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.faq-item {
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+.faq-item:has(.show) {
+  border-color: rgba(59, 130, 246, 0.35);
+}
+.faq-question {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 1.1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--slate-900);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.faq-question:hover {
+  background: #ffffff;
+}
+.faq-chevron {
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+  color: #64748b;
+}
+.faq-question[aria-expanded="true"] .faq-chevron,
+.faq-question:not(.collapsed) .faq-chevron {
+  transform: rotate(180deg);
+  color: #60a5fa;
+}
+.faq-answer {
+  padding: 0 1.25rem 1.1rem;
+  font-size: 0.9rem;
+  color: #94a3b8;
+  line-height: 1.75;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  margin-top: -1px;
+  padding-top: 0.85rem;
+}
+
+/* Navbar Overrides */
+#mainNavbar {
+    background: rgba(7, 3, 20, 0.8) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.nav-link {
+    color: var(--slate-300) !important;
+}
+.nav-link:hover, .nav-link.active {
+    color: var(--brand-accent) !important;
+}
+
+/* Elite Footer */
+footer {
+    background: #0d0721;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding: 4rem 0 2rem;
+    color: var(--slate-400);
+}
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+.footer-logo {
+    height: 40px;
+    margin-bottom: 1.5rem;
+}
+.footer-desc {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+.footer-heading {
+    color: var(--fg);
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+.footer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-list li {
+    margin-bottom: 0.75rem;
+}
+.footer-link {
+    color: var(--slate-400);
+    text-decoration: none;
+    transition: color 0.3s;
+    font-size: 0.95rem;
+}
+.footer-link:hover {
+    color: var(--brand-accent);
+}
+.footer-contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+.footer-contact-icon {
+    width: 20px;
+    height: 20px;
+    color: var(--brand-accent);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+.footer-divider {
+    border-color: rgba(255,255,255,0.1);
+    margin: 0 0 2rem 0;
+}
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    font-size: 0.9rem;
+}

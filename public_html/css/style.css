@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #070314;
+  --fg: #f8fafc;
+  --slate-300: #cbd5e1;
+  --slate-400: #94a3b8;
+  --slate-500: #64748b;
+  --slate-800: #1a103c;
+  --slate-900: #0d0721;
+  --brand-primary: #8b5cf6;
+  --brand-accent: #0ea5e9;
+  --brand-gold: #f59e0b;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg) !important;
+  color: var(--fg) !important;
+  font-family: 'Poppins', sans-serif !important;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Utility classes */
+.text-brand-primary  { color: var(--brand-primary) !important; }
+.text-brand-accent   { color: var(--brand-accent) !important; }
+.text-brand-gold     { color: var(--brand-gold) !important; }
+.text-slate-300      { color: var(--slate-300) !important; }
+.text-slate-400      { color: var(--slate-400) !important; }
+.text-slate-500      { color: var(--slate-500) !important; }
+.bg-slate-800        { background-color: var(--slate-800) !important; }
+.bg-slate-900        { background-color: var(--slate-900) !important; }
+.bg-brand-primary    { background-color: var(--brand-primary) !important; }
+
+/* Navbar */
+.navbar {
+  padding: 1rem 0;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+.navbar-brand img {
+  height: 38px;
+  width: auto;
+}
+.nav-link {
+  color: var(--slate-300) !important;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.5rem 0.75rem !important;
+  border-radius: 8px;
+  transition: color 0.2s, background 0.2s;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: #f8fafc !important;
+  background: rgba(255, 255, 255, 0.07);
+}
+.nav-icon {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 4px;
+}
+
+/* Sections */
+.section {
+  padding: 5rem 0;
+}
+
+/* Glass Card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.25rem;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+.glass-card:hover {
+  border-color: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* Testimonials */
+.testimonial-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.25rem;
+  padding: 2rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  border-left: 3px solid rgba(139, 92, 246, 0.3);
+}
+.testimonial-card:hover {
+  border-left-color: var(--brand-accent);
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateY(-4px);
+}
+.testi-stars {
+  display: flex;
+  gap: 3px;
+  color: var(--brand-gold);
+  margin-bottom: 1rem;
+}
+.testi-text {
+  color: var(--slate-300);
+  font-size: 0.9rem;
+  line-height: 1.8;
+  flex: 1;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+.testi-author {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+.testi-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: white;
+  flex-shrink: 0;
+}
+.testi-name {
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: white;
+  line-height: 1.2;
+}
+.testi-role {
+  font-size: 0.75rem;
+  color: var(--slate-500);
+  margin-top: 2px;
+}
+.testi-iso-badge {
+  margin-left: auto;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  font-family: monospace;
+  background: rgba(59, 130, 246, 0.12);
+  color: #60a5fa;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  white-space: nowrap;
+  align-self: flex-start;
+}
+
+/* Stat Card */
+.stat-card {
+  padding: 1rem;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Commitment List */
+.commitment-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  color: var(--slate-300);
+}

@@ -1,0 +1,23 @@
+{
+  "name": "new_way",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "build": "powershell -Command \"Compress-Archive -Path public_html, server.js, package.json -DestinationPath runethics-build.zip -Force\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "html-validator": "^6.0.1",
+    "image-size": "^2.0.2",
+    "nodemailer": "^8.0.3"
+  }
+}
